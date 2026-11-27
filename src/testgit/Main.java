@@ -8,8 +8,8 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("A : lou borys guillebaud");
-        Objectif = programmer ensemble
         System.out.println("B : Romane Berger");
 
     }
 }
+ Objectif = programmer ensemble
